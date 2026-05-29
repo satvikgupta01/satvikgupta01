@@ -1,7 +1,3 @@
-<!-- ========================================================= -->
-<!--                    PROFESSIONAL README                    -->
-<!-- ========================================================= -->
-
 <!-- Banner -->
 <p align="center">
   <img src="https://imarticus.org/blog/wp-content/uploads/2020/09/vsdq.gif" width="100%" />
